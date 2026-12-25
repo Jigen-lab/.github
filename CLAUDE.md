@@ -40,7 +40,7 @@ What it does (in order):
 1. `gh repo create` (private by default, public via `--public`)
 2. Scaffolds `README.md` + `.gitignore` (from github/gitignore for the language) + `.github/dependabot.yml` (from `dependabot-templates/<lang>.yml`) + `.github/workflows/ai-closure-summary.yml` + `LICENSE` (proprietary Jigen)
 3. Initial commit + push
-4. Grants team access (`@Jigen-lab/engineering` write, `@Jigen-lab/security` read)
+4. Grants team access (`@Jigen-lab/security` read); the project team is added by hand
 5. Enables Private Vulnerability Reporting (sometimes 404s on brand-new repos — retry manually if so)
 6. Enables Actions create-PR permission (`default_workflow_permissions: write`, `can_approve_pull_request_reviews: true`)
 7. Runs `sync-labels.sh` to apply the canonical label set

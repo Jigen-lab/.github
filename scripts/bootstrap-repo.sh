@@ -15,7 +15,7 @@
 #
 # What it does:
 #   1. Creates the repo (private by default) under Jigen-lab
-#   2. Grants @Jigen-lab/engineering write access, @Jigen-lab/security read access
+#   2. Grants @Jigen-lab/security read access (add the project team yourself)
 #   3. Enables Private Vulnerability Reporting
 #   4. Initializes a local git repo and pushes initial commit with:
 #       - README.md (skeleton)
@@ -265,8 +265,6 @@ run "git push -u origin main"
 # ---------- 4. Grant team access ----------
 if [[ "$GRANT_TEAMS" == "true" ]]; then
   step "Granting team access"
-  run "gh api -X PUT 'orgs/${ORG}/teams/engineering/repos/${ORG}/${REPO_NAME}' -f permission=push >/dev/null"
-  log "engineering → write"
   run "gh api -X PUT 'orgs/${ORG}/teams/security/repos/${ORG}/${REPO_NAME}' -f permission=pull >/dev/null"
   log "security → read"
 fi

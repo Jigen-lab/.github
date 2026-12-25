@@ -72,7 +72,7 @@ Creates a new repository under `Jigen-lab` with sensible defaults.
 1. Creates `Jigen-lab/<name>` (private by default)
 2. Scaffolds: `README.md`, `LICENSE` (MIT), `.gitignore`, `.github/dependabot.yml`
 3. Initial GPG-signed commit and push to `main`
-4. Grants `@Jigen-lab/engineering` write access, `@Jigen-lab/security` read access
+4. Grants `@Jigen-lab/security` read access; add the project team (`<project>-engineering`) yourself
 5. Enables Private Vulnerability Reporting
 6. Calls `sync-labels.sh` to apply the standard label set
 

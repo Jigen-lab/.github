@@ -22,7 +22,7 @@ ruleset.json                   reference for the org default-branch ruleset
 workflow-templates/            YAML templates copied into new repos
                                 (currently: ai-closure-summary.yml)
 dependabot-templates/          dependabot.yml templates per language
-                                (python, ts, dotnet, go, rust)
+                                (ts, py, cs, mix)
 README.md                      top-level overview
 scripts/README.md              full reference for both scripts and the issue-types
                                 vs labels model
@@ -33,7 +33,7 @@ scripts/README.md              full reference for both scripts and the issue-typ
 The most-used script. Provisions a new repo end-to-end:
 
 ```bash
-./bootstrap-repo.sh <repo-name> --lang <ts|python|dotnet|go|rust> [--description "..."] [--public] [--no-teams] [--dry-run]
+./bootstrap-repo.sh <repo-name> --lang <ts|py|cs|mix> [--description "..."] [--public] [--no-team] [--dry-run]
 ```
 
 What it does (in order):
